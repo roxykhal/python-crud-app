@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Pipenv
+# (keep Pipfile and Pipfile.lock tracked)
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
